@@ -53,7 +53,13 @@ SELL_SLIP = 300   # max_slippage_bps on sells: make sure exits fill
 DUST = True
 MAX_IMPACT_BPS = 12
 LOSS_BUDGET = 6   # USDC realized-loss budget for ladder entries
-LOCK_L = 3.3      # USDC: bank the grind at this adjusted PnL, switch to RIDE
+LOCK_L = 5.0      # USDC: bank the grind at this adjusted PnL, switch to RIDE
+                  # (raised from 3.3 after a measured sweep 2026-12-01: at 5.0
+                  # the dev window finishes +12.75 instead of +3.70, the
+                  # robustness right tail (windows >= +6) grows 3/30 -> 4/30
+                  # with the same +17.36 max, and the 2026-11-30 live tape
+                  # replay improves +3.76 -> +5.66; 6.5+ collapsed the
+                  # typical window and clipped the max)
 
 # --- sleeve (ride) parameters ---
 SLEEVE_LB = 60          # thrust lookback, bars
