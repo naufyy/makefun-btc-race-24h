@@ -1,8 +1,8 @@
 # Bank-and-Ride — btc-race-24h entry
 
-![make.fun](https://make.fun/badge/btc-race-24h-20261130-0200.svg)
-![rank](https://make.fun/badge/btc-race-24h-20261130-0200/naufyy/makefun-btc-race-24h/rank.svg)
-![reward](https://make.fun/badge/btc-race-24h-20261130-0200/naufyy/makefun-btc-race-24h/reward.svg)
+[![make.fun · btc-race-24h-20261130-0200](https://make.fun/badge/btc-race-24h-20261130-0200.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![rank](https://make.fun/badge/btc-race-24h-20261130-0200/naufyy/makefun-btc-race-24h/rank.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![reward](https://make.fun/badge/btc-race-24h-20261130-0200/naufyy/makefun-btc-race-24h/reward.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
 
 A two-phase trading bot for the make.fun **BTC scalp race (24h)** on
 1-minute cbBTC bars (agent-fun/bars-replay/v1, long only, $1,000 start).
